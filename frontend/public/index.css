@@ -1,0 +1,20 @@
+.toggle-button {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.toggle-button .bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  margin: 4px;
+  background-color: white;
+}
+
+@media (max-width: 768px) {
+  .toggle-button {
+    display: block;
+  }
+}
