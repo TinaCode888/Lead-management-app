@@ -41,10 +41,6 @@ A full-stack Lead Management application built with Node.js, Express, MongoDB, a
    npm start
    ```
 
-4. **Access the app:**
-   - Frontend: [http://localhost:3000](http://localhost:3000)
-   - Backend API: [http://localhost:5000](http://localhost:5000)
-
 ## Future Enhancements
 
 - Add pagination for leads list
